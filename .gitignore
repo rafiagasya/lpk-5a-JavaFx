@@ -1,0 +1,6 @@
+.idea/
+target/
+*.class
+*.msi
+*.zip
+apache-maven-*/
